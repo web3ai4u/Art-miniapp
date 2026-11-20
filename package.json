@@ -1,0 +1,22 @@
+{
+  "name": "art-miniapp",
+  "version": "2.0.0",
+  "description": "Telegram Mini App для интерактивной генеративной живописи на p5.js — 10 алгоритмов, 8 палитр, 16 пресетов.",
+  "main": "Server.js",
+  "scripts": {
+    "start": "node Server.js",
+    "ngrok": "ngrok http 3000"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "node-telegram-bot-api": "^0.66.0"
+  },
+  "devDependencies": {
+    "ngrok": "^5.0.0-beta.2"
+  },
+  "license": "Apache-2.0"
+}
