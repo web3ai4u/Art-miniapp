@@ -4,15 +4,18 @@ Telegram Mini App для интерактивной генеративной ж�
 
 Бот присылает кнопку «🎨 Открыть Mini App», в которой открывается интерфейс со слайдерами, управлением сидом, пресетами и кнопками «Скачать PNG» / «Поделиться в Telegram».
 
-## Что нового (v2.0 — развитие репо)
+## Что нового
 
-Репозиторий взят в развитие: ветка `feature/particle-art-mode` (алгоритм частиц) влита в основную линию, добавлены **7 современных алгоритмов генеративного искусства**, **8 именованных палитр** и **галерея из 16 пресетов**. Все пресеты отрендерены headless-Chromium в PNG 1000×1000 (см. `download/presets/` и `gallery.html`).
+**v2.1** — добавлены 4 современных алгоритма (DLA, Metaballs/marching squares, Moiré, Fractal Flames), 3 «3D-агрегатора» (3D Flow Field, Torus Knot, 3D DLA), режим меток «Буквы+цифры» для flowfield/particles, улучшен Truchet (заливка клеток — без одноцветного фона), убран статичный пресет «Витраж». Итог: **17 алгоритмов, 22 пресета**.
 
-- **Алгоритмы (10):** Flow Field, Quantum Harmonics, Particles (tadpoles/sand/letters) — исходные; **Turing RD** (Gray–Scott), **Voronoi** (Worley), **L-system**, **Curl Noise** (доменное искажение), **Circle Packing**, **Harmonograph**, **Truchet** — новые.
+**v2.0** — репозиторий взят в развитие: ветка `feature/particle-art-mode` (алгоритм частиц) влита в основную линию, добавлены 7 современных алгоритмов генеративного искусства, 8 именованных палитр и галерея пресетов. Все пресеты отрендерены headless-Chromium в PNG 1000×1000 (см. `download/presets/` и `gallery.html`).
+
+- **Алгоритмы (17):** Flow Field, Quantum Harmonics, Particles (tadpoles/sand/letters) — исходные; Turing RD (Gray–Scott), Voronoi (Worley), L-system, Curl Noise, Circle Packing, Harmonograph, Truchet — v2.0; **DLA, Metaballs, Moiré, Fractal Flames, 3D Flow, Torus Knot, 3D DLA** — v2.1.
 - **Палитры (8):** Anthropic, Закат, Море, Лес, Тундра, Мрак, Сакура, Сталь — свотчами в один клик, плюс три color-picker.
-- **Пресеты (16):** готовые кураторские комбинации «алгоритм + параметры + палитра + сид» с названиями и описаниями. Полный каталог — в [`PRESETS.md`](./PRESETS.md).
+- **Пресеты (22):** готовые кураторские комбинации «алгоритм + параметры + палитра + сид». 4 пресета (Шторм над тундрой, Туман в долине, Морской шторм, Песчаный шёлк) используют буквы+цифры вместо точек. Полный каталог — в [`PRESETS.md`](./PRESETS.md).
+- **Метки (flowfield/particles):** переключатель «Точки/линии» ↔ «Буквы+цифры» (A–Z, 0–9).
 - **Сиды:** prev/next/random/прямой ввод. Одинаковый сид = одинаковая картина (`randomSeed` + `noiseSeed`).
-- **URL-пресеты:** `index.html?preset=Витраж` или `?algo=turing&seed=2026&p_feedRate=0.029`.
+- **URL-пресеты:** `index.html?preset=Кристалл DLA` или `?algo=flames&seed=303`.
 - **Действия:** Сбросить параметры, Скачать PNG, Поделиться в Telegram (`navigator.share` с файлом / fallback).
 - **Бот-команды:** `/start`, `/help`, `/open`, `/seed`.
 
